@@ -1,0 +1,24 @@
+(* Created using Scale Workshop 3.1.0 *)
+
+"31edo meantone[19]"
+1 = [1 3 1 1>@Hz.2.5.11
+
+[2/31> "A♯" navy
+[3/31> "B♭" maroon
+[5/31> "B♮" white
+[6/31> "C♭" maroon
+[8/31> "C♮" white
+[10/31> "C♯" navy
+[11/31> "D♭" maroon
+[13/31> "D♮" white
+[15/31> "D♯" navy
+[16/31> "E♭" maroon
+[18/31> "E♮" white
+[20/31> "E♯" navy
+[21/31> "F♮" white
+[23/31> "F♯" navy
+[24/31> "G♭" maroon
+[26/31> "G♮" white
+[28/31> "G♯" navy
+[29/31> "A♭" maroon
+[1> "A♮" white
